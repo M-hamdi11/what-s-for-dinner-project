@@ -1,0 +1,59 @@
+@media (min-width: 768px) {
+    .nav-title .nav-header{
+        Font-Size:24px;
+        Line-Height:1.3rem;
+        Font-Weight:700;
+        color: oklch(21% .034 264.665);
+    }
+    .nav-title .nav-p{
+        Font-Size:14px;
+           Line-Height:1.4rem;
+           color: oklch(55.1% .027 264.364);
+       }
+       .collapse ul li i{
+        font-size: 20px;
+       }
+       .food-name .food-title{
+        font-size: 36px;
+        line-height: 1.1rem;
+        font-weight: 700;
+        margin: 20px 0px;
+       
+       
+       }
+       .food-name .food-paragraph{
+
+        font-size: 18px;
+        line-height: 1.5rem;
+        
+       } 
+       .left .desc {
+        font-size: 16px;
+        line-height: 1.4rem;
+       }
+       .right .calo{
+        font-size: 20px;
+        line-height: 1.4rem;
+       }
+       .food-pic{
+        height: 100%;
+        width: 100%;
+        border-radius: 10px;
+        -webkit-border-radius: 10px;
+        -moz-border-radius: 10px;
+        -ms-border-radius: 10px;
+        -o-border-radius: 10px;
+       }
+       
+       .food-pic #food-img{
+        height: 100%;
+        width: 100%;
+        border-radius: 10px;
+        -webkit-border-radius: 10px;
+        -moz-border-radius: 10px;
+        -ms-border-radius: 10px;
+        -o-border-radius: 10px;
+    }
+    
+
+}

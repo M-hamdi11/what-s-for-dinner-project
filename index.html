@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>What's For Dinner</title>
+    <link rel="stylesheet" href="media/media.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg p-4">
+      <div class="container">
+        <div class="d-flex justify-content-center align-items-center">
+          <div class="icon">
+            <i class="fa-solid fa-utensils text-white"></i>
+          </div>
+          <div class="nav-title">
+            <h1 class="m-0 nav-header">What's For Dinner</h1>
+            <p class="m-0 nav-p">Your daily meal inspiration</p>
+          </div>
+        </div>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul
+            class="navbar-nav ms-auto d-flex gap-3 align-items-start align-items-lg-center mt-4 mt-lg-0 border-lg-0"
+          >
+            <li class="nav-item d-flex gap-2 align-items-center ms-1">
+              <i class="fa-solid fa-bookmark"></i>
+              <p class="m-0 d-lg-none gray">Save Recipes</p>
+            </li>
+            <li class="nav-item d-flex gap-2 align-items-center ms-1">
+              <i class="fa-solid fa-clock-rotate-left"></i>
+              <p class="m-0 d-lg-none gray">Recent</p>
+            </li>
+            <li class="nav-item d-flex gap-2 align-items-center ms-1">
+              <i class="fa-solid fa-gear"></i>
+              <p class="m-0 d-lg-none gray">Settings</p>
+            </li>
+            <li class="nav-item">
+              <div class="photo d-flex gap-2 align-items-center">
+                <img
+                  src="images/avatar-4 (1).jpg"
+                  alt="person"
+                  class="rounded-circle w-100"
+                />
+                <p class="m-0 d-lg-none gray">Profile</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <main class="mt-5">
+      <section class="container-lg" id="main">
+        <div class="row p-1 g-0" id="food-java">
+          <div class="col-md-5">
+            <div class="food-pic position-relative">
+              <div id="food-img" class="w-100">
+                <img
+                src="images/photo-1603133872878-684f208fb84b.jfif"
+                alt="food"
+                class="w-100 h-100 object-fit-cover"
+                
+              />
+              </div>
+              <div
+                class="star d-flex align-items-center position-absolute gap-2" id="rate-star"
+              >
+                <i class="fa-solid fa-star star-color"></i>
+                <p class="m-0 star-rate" id="rate">4.5</p>
+                <p class="gray m-0 star-review">(324 reviews)</p>
+              </div>
+              <div
+                class="perp-cook-serving position-absolute d-flex gap-5 justify-content-around"
+              >
+                <div
+                  class="prep d-flex flex-column justify-content-center align-items-center"
+                >
+                  <i class="fa-solid fa-clock clock-i"></i>
+                  <p class="m-0 gray totorial-title">
+                    Prep Time
+                  </p>
+                  <p class="m-0 count" id="prep_time">15 min</p>
+                </div>
+                <div
+                  class="cook-time d-flex flex-column justify-content-center align-items-center"
+                >
+                  <i class="fa-solid fa-fire-burner fire-i"></i>
+                  <p class="m-0 gray totorial-title">Cook Time</p>
+                  <p class="m-0 count" id="cook_time">15 min</p>
+                </div>
+                <div
+                  class="servings d-flex flex-column justify-content-center align-items-center"
+                >
+                  <i class="fa-solid fa-users users-i"></i>
+                  <p class="m-0 gray totorial-title">Servings</p>
+                  <p class="m-0 count" id="servings">4 people</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-7 bg-white pe-3">
+            <div class="d-lg-flex align-items-center justify-content-between">
+              <div class="food-info ps-3 justify-content-end order-lg-2">
+                <div class="saved-share d-flex justify-content-end mt-4 gap-3">
+                  <div class="saved light-orange rounded-3">
+                    <i class="fa-solid fa-bookmark orange"></i>
+                  </div>
+                  <div class="share light-orange rounded-3">
+                    <i class="fa-solid fa-share-nodes orange"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="food-name mt-3 p-3 order-lg-1">
+                <div class="spans d-flex align-items-center gap-3 mb-2">
+                  <span class="span1" id="deffuculty"> Easy </span>
+                  <span class="span2" id="category"> Asian </span>
+                </div>
+                <h3 class="food-title" id="name">Chicken Stir-Fry</h3>
+                <p class="food-paragraph gray mt-2" id="desc">
+                  Quick and healthy stir-fry with colorful vegetables
+                </p>
+              </div>
+            </div>
+
+            <ul
+              class="nav nav-tabs d-flex justify-content-center gap-4 p-3"
+              id="myTab"
+              role="tablist"
+            >
+              <li class="nav-item" role="presentation">
+                <button
+                  class="nav-link active m-0"
+                  id="home-tab"
+                  data-bs-toggle="tab"
+                  data-bs-target="#home-tab-pane"
+                  type="button"
+                  role="tab"
+                  aria-controls="home-tab-pane"
+                  aria-selected="true"
+                >
+                  <i class="fa-solid fa-list-check"></i>
+                  Ingredients
+                </button>
+              </li>
+
+              <li class="nav-item" role="presentation">
+                <button
+                  class="nav-link"
+                  id="profile-tab"
+                  data-bs-toggle="tab"
+                  data-bs-target="#profile-tab-pane"
+                  type="button"
+                  role="tab"
+                  aria-controls="profile-tab-pane"
+                  aria-selected="false"
+                >
+                  <i class="fa-solid fa-book-open"></i>
+                  Instructions
+                </button>
+              </li>
+
+              <li class="nav-item" role="presentation">
+                <button
+                  class="nav-link"
+                  id="contact-tab"
+                  data-bs-toggle="tab"
+                  data-bs-target="#contact-tab-pane"
+                  type="button"
+                  role="tab"
+                  aria-controls="contact-tab-pane"
+                  aria-selected="false"
+                >
+                  <i class="fa-solid fa-chart-pie"></i>
+                  Nutrition
+                </button>
+              </li>
+
+              <li class="nav-item" role="presentation">
+                <button
+                  class="nav-link"
+                  id="tips"
+                  data-bs-toggle="tab"
+                  data-bs-target="#tips-tab-pane"
+                  type="button"
+                  role="tab"
+                  aria-controls="tips-tab-pane"
+                  aria-selected="false"
+                >
+                  <i class="fa-solid fa-lightbulb"></i>
+
+                  Chef's Tips
+                </button>
+              </li>
+            </ul>
+
+            <div class="tab-content p-2" id="myTabContent">
+              <div
+                class="tab-pane fade show active light-tap"
+                id="home-tab-pane"
+                role="tabpanel"
+                aria-labelledby="home-tab"
+                tabindex="0"
+              >
+                <div class="d-flex flex-column gap-3" id="ingredients-list" >
+                </div>
+              </div>
+              <div
+                class="tab-pane fade p-1"
+                id="profile-tab-pane"
+                role="tabpanel"
+                aria-labelledby="profile-tab"
+                tabindex="0"
+              >
+                <div
+                  class="d-flex flex-column gap-4 inst justify-content-center"
+                  id="instructions-list"
+                >
+                </div>
+              </div>
+
+              <div
+                class="tab-pane fade"
+                id="contact-tab-pane"
+                role="tabpanel"
+                aria-labelledby="contact-tab"
+                tabindex="0"
+              >
+                <div class="row g-3" id="nutrition-info">
+
+                </div>
+
+              </div>
+
+              <div
+                class="tab-pane fade"
+                id="tips-tab-pane"
+                role="tabpanel"
+                aria-labelledby="tips"
+                tabindex="0"
+              >
+                <div id="tipsss">
+                 
+                </div>
+              </div>
+            
+            </div>
+
+            <div class="button">
+              <button
+                class="btn rounded-3 boto text-white"
+                onclick="get_meal()"
+              >
+                <i class="fa-solid fa-rotate"></i>
+                Try Another Recipe
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
